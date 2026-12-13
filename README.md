@@ -14,8 +14,8 @@
 
 I'm a **Data Scientist** and **AI Engineer** from Málaga, Spain, with a Bachelor's degree in Software Engineering from the University of Málaga and the **Azure AI Engineer Associate** certification. I like tackling complex problems and turning them into practical solutions.
 
-- 💼 Data Scientist at **Plain Concepts**, working in **Python**: production **GenAI agents** with Google ADK, Vertex AI and Gemini for beauty and fashion clients, **RAG** systems with LangChain, Azure AI Foundry, Azure OpenAI and Azure AI Search, and **LLM evaluation** (DeepEval, RAGAS) that gates releases in CI/CD
-- 📈 Also at work: data and ML pipelines (Prefect, BigQuery), LLM email automation (classification, attachment data extraction, reply drafting), sales forecasting with CatBoost, an audio-to-sheet-music deep learning MVP, and multi-cloud deployment on GCP and Azure
+- 💼 Data Scientist at **Plain Concepts**, working in **Python**: production **GenAI agents** with Google ADK, Vertex AI and Gemini for beauty and fashion clients, **RAG** systems with LangChain, Azure AI Foundry, Azure OpenAI and Azure AI Search, Copilot Studio multi-agent flows for an engineering client, and **LLM evaluation** (DeepEval, RAGAS) that gates releases in CI/CD
+- 📈 Also at work: data and ML pipelines (Prefect, BigQuery), LLM email automation for a food and beverage client (classification, attachment data extraction, reply drafting), sales forecasting with CatBoost, an audio-to-sheet-music deep learning MVP, and multi-cloud deployment on GCP and Azure
 - 🔭 Interested in **Machine Learning**, **Data Science**, **Web Development** and **Game Development**
 - 🎮 I make small games and game-jam entries, and tinker with Raspberry Pi / ESP32 hardware
 - 🐧 Linux enthusiast, with a lot of time spent on dotfiles
