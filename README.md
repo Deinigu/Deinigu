@@ -1,6 +1,6 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:576cbc,100:19376d&height=300&section=header&text=Diego%20L%C3%B3pez%20Reduello&fontSize=60&fontColor=fff&animation=fadeIn&desc=Data%20Scientist%20%2F%20ML%20Engineer&fontAlignY=40&descSize=24)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:576cbc,100:19376d&height=300&section=header&text=Diego%20L%C3%B3pez%20Reduello&fontSize=60&fontColor=fff&animation=fadeIn&desc=Data%20Scientist%20%2F%20AI%20Engineer&fontAlignY=40&descSize=24)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-deinigu.github.io-576cbc?style=for-the-badge&logo=astro&logoColor=white)](https://deinigu.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dlreduello-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dlreduello/)
@@ -12,9 +12,10 @@
 
 ## 👋 About me
 
-I'm a **Data Scientist** and **ML Engineer** from Málaga, Spain, with a Bachelor's degree in Software Engineering from the University of Málaga. I like tackling complex problems and turning them into practical solutions.
+I'm a **Data Scientist** and **AI Engineer** from Málaga, Spain, with a Bachelor's degree in Software Engineering from the University of Málaga and the **Azure AI Engineer Associate** certification. I like tackling complex problems and turning them into practical solutions.
 
-- 💼 Data Scientist at **Plain Concepts**, building AI solutions with **LLMs** and **Machine Learning** for clients
+- 💼 Data Scientist at **Plain Concepts**, building production **GenAI agents** on Google Cloud (Vertex AI, Gemini), **RAG** systems on Azure OpenAI and Azure AI Search, and **LLM evaluation** frameworks that gate releases in CI/CD
+- 📈 Also at work: data and ML pipelines (Prefect, BigQuery), sales forecasting with CatBoost, an audio-to-sheet-music deep learning MVP, and multi-cloud deployment on GCP and Azure
 - 🔭 Interested in **Machine Learning**, **Data Science**, **Web Development** and **Game Development**
 - 🎮 I make small games and game-jam entries, and tinker with Raspberry Pi / ESP32 hardware
 - 🐧 Linux enthusiast, with a lot of time spent on dotfiles
@@ -25,7 +26,7 @@ I'm a **Data Scientist** and **ML Engineer** from Málaga, Spain, with a Bachelo
 | Project | Description | Stack |
 | ------- | ----------- | ----- |
 | [**TFG-Diego**](https://github.com/Deinigu/TFG-Diego) | Final degree project: neural network that detects and classifies chess pieces, plus image processing to locate them on the board. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/-YOLOv8-111F68?logo=yolo&logoColor=white) |
-| [**cuphead-rl**](https://github.com/Deinigu/cuphead-rl) | Reinforcement learning agent (PPO) that learns to beat the Goopy Le Grande boss in Cuphead inside a custom simulator, then plays the real game through a BepInEx mod with no extra training. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) ![Stable-Baselines3](https://img.shields.io/badge/-Stable--Baselines3-EE4C2C?logo=pytorch&logoColor=white) |
+| [**cuphead-rl**](https://github.com/Deinigu/cuphead-rl) | Reinforcement learning agent (PPO) that learns to beat the Goopy Le Grande boss in Cuphead inside a custom simulator (~400x faster than real time), then plays the real game through a BepInEx mod with no extra training. It beats the real boss in **30 of 30 fights**. | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-512BD4?logo=dotnet&logoColor=white) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Stable-Baselines3](https://img.shields.io/badge/-Stable--Baselines3-EE4C2C?logo=pytorch&logoColor=white) ![Gymnasium](https://img.shields.io/badge/-Gymnasium-0081A5?logo=openaigym&logoColor=white) |
 | [**DeltaBacklog**](https://github.com/Deinigu/DeltaBacklog) | Lightweight videogame backlog manager that runs on a Raspberry Pi 3B+. | ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry%20Pi-A22846?logo=raspberrypi&logoColor=white) |
 | [**portfolio**](https://github.com/Deinigu/portfolio) | My personal website, with projects, games, music and career timeline. | ![Astro](https://img.shields.io/badge/-Astro-BC52EE?logo=astro&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white) |
 
@@ -39,12 +40,17 @@ More on my [portfolio](https://deinigu.github.io/portfolio/) and in my [reposito
 ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![CatBoost](https://img.shields.io/badge/-CatBoost-FFCC00?style=flat-square&logoColor=black)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/-YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white)
+![Stable-Baselines3](https://img.shields.io/badge/-Stable--Baselines3-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Gymnasium](https://img.shields.io/badge/-Gymnasium-0081A5?style=flat-square&logo=openaigym&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat-square&logoColor=white)
 
 ### 🤖 LLMs & MLOps
 ![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
@@ -54,8 +60,14 @@ More on my [portfolio](https://deinigu.github.io/portfolio/) and in my [reposito
 ![OpenAI](https://img.shields.io/badge/-OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
 ![Azure OpenAI](https://img.shields.io/badge/-Azure%20OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Azure AI Foundry](https://img.shields.io/badge/-Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure AI Search](https://img.shields.io/badge/-Azure%20AI%20Search-0078D4?style=flat-square&logoColor=white)
+![Copilot Studio](https://img.shields.io/badge/-Copilot%20Studio-0078D4?style=flat-square&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/-Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Google ADK](https://img.shields.io/badge/-Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![DeepEval](https://img.shields.io/badge/-DeepEval-6B4EFF?style=flat-square&logoColor=white)
+![RAGAS](https://img.shields.io/badge/-RAGAS-333333?style=flat-square&logoColor=white)
+![Prefect](https://img.shields.io/badge/-Prefect-070E10?style=flat-square&logo=prefect&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/-GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 
 ### 🌐 Web & API development
@@ -71,6 +83,7 @@ More on my [portfolio](https://deinigu.github.io/portfolio/) and in my [reposito
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/-MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white)
 ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6446?style=flat-square&logoColor=white)
 ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
@@ -83,13 +96,16 @@ More on my [portfolio](https://deinigu.github.io/portfolio/) and in my [reposito
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/-C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-336791?style=flat-square&logoColor=white)
 ![Markdown](https://img.shields.io/badge/-Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
 ### ☁️ DevOps & cloud
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/-Azure%20DevOps-0078D7?style=flat-square&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Microsoft Teams](https://img.shields.io/badge/-Microsoft%20Teams-6264A7?style=flat-square&logoColor=white)
 ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/-GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
 
@@ -128,6 +144,7 @@ More on my [portfolio](https://deinigu.github.io/portfolio/) and in my [reposito
 - [Microsoft Certified: Azure AI Fundamentals](https://www.credly.com/badges/84ca4507-36c2-4351-b3e4-351c56844016/linked_in_profile)
 - [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/B13ANDOH6KSR) (Coursera)
 - [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/O2KWIQ4KNB4D) (Coursera)
+- B2 First (FCE) (Cambridge English)
 
 ## 📊 GitHub stats
 
